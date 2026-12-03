@@ -1,0 +1,15 @@
+D:\Praktika\ZpSotrydT\ZpSotrydT\bin\Release\ZpSotrydT.exe.config
+D:\Praktika\ZpSotrydT\ZpSotrydT\bin\Release\ZpSotrydT.exe
+D:\Praktika\ZpSotrydT\ZpSotrydT\bin\Release\ZpSotrydT.pdb
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.csproj.AssemblyReference.cache
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\MainWindow.g.cs
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\App.g.cs
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT_MarkupCompile.cache
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT_MarkupCompile.lref
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\MainWindow.baml
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.g.resources
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.Properties.Resources.resources
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.csproj.GenerateResource.cache
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.csproj.CoreCompileInputs.cache
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.exe
+D:\Praktika\ZpSotrydT\ZpSotrydT\obj\Release\ZpSotrydT.pdb
